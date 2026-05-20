@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | DAnam4</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <main class="login-shell">
+        <section class="login-card" aria-labelledby="login-title">
+            <a class="back-link" href="index.html">Back Home</a>
+            <p class="eyebrow">Welcome back</p>
+            <h1 id="login-title">Login to DAnam4</h1>
+            <p class="intro">Enter your account information to continue to your workspace.</p>
+
+            <form class="login-form">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" placeholder="Enter password" required>
+
+                <div class="form-row">
+                    <label class="remember">
+                        <input type="checkbox" name="remember">
+                        Remember me
+                    </label>
+                    <a href="#">Forgot password?</a>
+                </div>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p class="signup-note">No account yet? <a href="index.html">Start from home</a></p>
+        </section>
+    </main>
+</body>
+</html>
